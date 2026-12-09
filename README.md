@@ -60,14 +60,14 @@ const sani = {
 
 ## 🚀 Featured Systems & Research
 
-| Project | Domain & Highlights | Tech Stack | Links |
+| Project | Highlights | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **🚩 FlagShip** | Enterprise feature-flag & gradual-rollout platform with `< 10 µs p99` rule evaluation, SSE push updates, 2-person approvals & A/B stats | `Java 21` `Spring Boot 4` `PostgreSQL` `Docker` | [![Repo](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Sabbirhossansani/flagship) |
-| **🧭 TripSense** | Cross-city group travel consensus & 5-paradigm XAI platform (`TripSense-FairNet v3`, `109,612` params) + Elsevier manuscript | `FastAPI` `React 19` `PyTorch` `LightGBM` | [![Live](https://img.shields.io/badge/Live-Vercel-000000?style=flat-square&logo=vercel)](https://tripsense-liart.vercel.app) [![Repo](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Sabbirhossansani/TripSense) |
-| **🩺 DermBridge-X** | Final-Year Design Project: Multimodal evidential skin lesion triage (`94.97%` Macro-AUROC on `MILK10k`, `5,240` lesions) | `PyTorch` `ConvNeXt-V2` `DermFM-Zero` `Gradio` | [![Live](https://img.shields.io/badge/Demo-HF_Space-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/sani0185/DermBridge-X-Demo) [![Web](https://img.shields.io/badge/Web-Vercel-000000?style=flat-square&logo=vercel)](https://dermbridge-x-ai.vercel.app) [![Repo](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Sabbirhossansani/DermBridge-X) |
-| **🧮 HisabMate** | Realtime group tour expense & settlement manager with math-input parsing, bKash/Nagad 1-tap copy & cloud sync | `TypeScript` `React 19` `Supabase` `Tailwind` | [![Live](https://img.shields.io/badge/Live-Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://hisabmate.onrender.com) [![Repo](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Sabbirhossansani/hisabmate) |
-| **🤖 BikroyBot** | Multimodal AI sales assistant & order state machine for Facebook Pages / Messenger commerce | `TypeScript` `Node.js` `Gemini AI` `Supabase` | [![Repo](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Sabbirhossansani/bikroybot) |
-| **🛍️ KUN & Shundor** | Next.js 14 e-commerce storefront + admin panel (`kun-website`) and Python/SQLite3 retail inventory tracker | `Next.js 14` `Supabase` `Python` `SQLite3` | [![Live](https://img.shields.io/badge/Live-Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://shundor-product.onrender.com/) [![Repo](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Sabbirhossansani/kun-website) |
+| **🚩 FlagShip** | Feature-flag & rollout platform (`<10 µs p99` eval, SSE, A/B stats) | `Java 21` `Spring Boot` `PostgreSQL` `Docker` | [![Repo](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Sabbirhossansani/flagship) |
+| **🧭 TripSense** | Group travel consensus & 5-paradigm XAI (`TripSense-FairNet v3`) | `FastAPI` `React 19` `PyTorch` `LightGBM` | [![Live](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel)](https://tripsense-liart.vercel.app) [![Repo](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Sabbirhossansani/TripSense) |
+| **🩺 DermBridge-X** | FYDP: Multimodal skin lesion triage (`94.97%` AUROC on `MILK10k`) | `PyTorch` `ConvNeXt-V2` `Gradio` | [![HF](https://img.shields.io/badge/HF_Demo-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/sani0185/DermBridge-X-Demo) [![Web](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel)](https://dermbridge-x-ai.vercel.app) [![Repo](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Sabbirhossansani/DermBridge-X) |
+| **🧮 HisabMate** | Realtime group expense manager with math parsing & cloud sync | `TypeScript` `React 19` `Supabase` | [![Live](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://hisabmate.onrender.com) [![Repo](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Sabbirhossansani/hisabmate) |
+| **🤖 BikroyBot** | Multimodal AI sales assistant & order state machine | `TypeScript` `Node.js` `Gemini AI` | [![Repo](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Sabbirhossansani/bikroybot) |
+| **🛍️ KUN & Shundor** | Next.js 14 e-commerce + admin & Python/SQLite3 inventory tracker | `Next.js 14` `Supabase` `Python` `SQLite3` | [![Live](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://shundor-product.onrender.com/) [![Repo](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/Sabbirhossansani/kun-website) |
 
 ---
 
@@ -94,8 +94,8 @@ const sani = {
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sabbirhossansani&show_icons=true&hide_border=true&theme=tokyonight&title_color=38BDF8&icon_color=38BDF8&bg_color=070A12" height="168" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sabbirhossansani&layout=compact&hide_border=true&theme=tokyonight&title_color=38BDF8&bg_color=070A12" height="168" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sabbirhossansani&theme=tokyonight" height="175" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sabbirhossansani&theme=tokyonight" height="175" alt="Top Languages" />
 </div>
 
 <div align="center">
