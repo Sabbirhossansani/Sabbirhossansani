@@ -5,7 +5,7 @@
 
 <!-- Dynamic Sky-Blue Typing Animation (Matches sani-system.onrender.com) -->
 <a href="https://sani-system.onrender.com/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Final-Year+CSE+Student+%40+DIU+(Software+Engineering);Full-Stack+Web%2C+Backend+%26+Applied+AI+Builder;Creator+of+FlagShip%2C+TripSense%2C+DermBridge-X+%26+HisabMate" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=CSE+Final-Year+Undergrad+%7C+Major%3A+Software+Engineering;Full-Stack+Developer+%26+Applied+AI%2FML+Researcher;Creator+of+FlagShip%2C+TripSense%2C+DermBridge-X+%26+HisabMate" alt="Typing SVG" />
 </a>
 
 <br/>
